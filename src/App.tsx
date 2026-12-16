@@ -239,7 +239,7 @@ export default function Portfolio(): ReactElement {
                     <h4 className="font-bold text-lg text-[#4B3832]">{edu.school}</h4>
                     <p className="text-[#8A9A5B] font-bold">{edu.degree}</p>
                     <p className="text-xs text-[#888] mb-2">{edu.date}</p>
-                    <div className="text-[#6F4E37] mt-2 text-sm"><ReactMarkdown>{edu.details}</ReactMarkdown></div>
+                    <div className="text-[#6F4E37] mt-2 text-sm space-y-2 [&_a]:font-semibold [&_a]:underline"><ReactMarkdown>{edu.details}</ReactMarkdown></div>
                   </div>
                 ))}
               </GenericModal>

@@ -5,8 +5,8 @@ import type { PortfolioData } from './types.ts';
 export const DATA: PortfolioData = {
   profile: {
     name: "I Komang Sena Aji Buwana",
-    roles: ["Software Engineer", "Technical Lead", "Master of Computing Advanced Student"],
-    objective: "Results-driven software engineer with 5+ years of experience building **full-stack fintech and digital products used by millions of users** in leading Indonesian banks and startups. Skilled in designing and delivering scalable, cloud-ready systems with modern JavaScript/TypeScript stacks, React/React Native, Node.js, GraphQL, and containerized microservices, complemented by strong DevOps exposure on Docker, Kubernetes, and OpenShift. Demonstrated leadership through **technical lead roles, Agile team enablement, and end-to-end ownership** of wealth management, payments, and investment features that improved user growth, automation, and code quality metrics. Entrepreneurial and product-minded, with experience co-founding an ed-tech startup, freelancing across banking, wellness, and ecommerce domains, and consistently winning national-level competitions and scholarships for innovation and impact. Currently pursuing a **Master of Computing at the Australian National University** with a focus on algorithms, machine learning, and AI-driven, cloud-native architectures, and eager to drive high-impact solutions at the intersection of **software engineering and intelligent systems.**",
+    roles: ["Software Engineer", "Technical Lead", "Master of Computing Advanced Graduate"],
+    objective: "Results-driven software engineer with 5+ years of experience building **full-stack fintech and digital products used by millions of users** in leading Indonesian banks and startups. Skilled in designing and delivering scalable, cloud-ready systems with modern JavaScript/TypeScript stacks, React/React Native, Node.js, GraphQL, and containerized microservices, complemented by strong DevOps exposure on Docker, Kubernetes, and OpenShift. Demonstrated leadership through **technical lead roles, Agile team enablement, and end-to-end ownership** of wealth management, payments, and investment features that improved user growth, automation, and code quality metrics. Entrepreneurial and product-minded, with experience co-founding an ed-tech startup, freelancing across banking, wellness, and ecommerce domains, and consistently winning national-level competitions and scholarships for innovation and impact. Completed a **Master of Computing (Advanced) with Commendation at the Australian National University** with a focus on algorithms, machine learning, and AI-driven, cloud-native architectures, and eager to drive high-impact solutions at the intersection of **software engineering and intelligent systems.**",
     location: "Canberra🇦🇺 ↔️ Jakarta🇮🇩",
     email: "mail@sena.web.id",
     avatar: IMAGES.DP,
@@ -56,8 +56,8 @@ export const DATA: PortfolioData = {
       id: 1, 
       degree: "Master of Computing (Advanced)", 
       school: "Australian National University", 
-      date: "Feb 2025 - Nov 2026 (Expected)",
-      details: "GPA: 6.50 / 7.00. Coursework: Algorithms, Machine Learning, Structured Programming, Relational Databases, Logic, Discrete Mathematics, Computing Internships." 
+      date: "Feb 2025 - Dec 2026",
+      details: "GPA: 6.67 / 7.00. Awarded With Commendation. Coursework: Algorithms, Machine Learning, Structured Programming, Relational Databases, Logic, Discrete Mathematics, Computing Internships.\n\n[View certified transcript](https://www.myequals.net/sharelink/d1813bd1-fc8b-4af7-88d4-34a37b273f36/35cf3159-a887-43d4-a7cc-c251d2eb56ea)" 
     },
     { 
       id: 2, 
@@ -239,6 +239,7 @@ export const DATA: PortfolioData = {
     ]
   },
   awards: [
+    "Awarded With Commendation (2026) - Master of Computing (Advanced), ANU",
     "LPDP Scholarship (2024) - Full scholarship for ANU Master's",
     "Ganesha Karsa Award (2019) - ITB Outstanding Student",
     "1st Winner Rekkinnovation (2018)",
